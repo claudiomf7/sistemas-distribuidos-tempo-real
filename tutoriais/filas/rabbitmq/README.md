@@ -103,3 +103,31 @@ Apagar também o volume e reiniciar do zero: `docker compose down -v`. Este coma
 - Docker Compose: https://docs.docker.com/compose/
 
 **Reprodutibilidade:** imagem fixada em `rabbitmq:4.1.2-management` e Pika em `1.3.2`. Valide novamente em outra máquina antes de afirmar que houve teste em máquina limpa.
+## Evidências de execução
+
+### Consumidor Direct
+![Consumidor Direct](imagens/consumidor-direct.png)
+
+### Consumidor Direct - segunda execução
+![Consumidor Direct 1](imagens/consumidor-direct1.png)
+
+### Fila com mensagens pendentes
+![Fila com mensagens pendentes](imagens/fila-mensagens-pendentes.png)
+
+### Produtor Topic
+![Produtor Topic](imagens/produtor-topic.png)
+
+### Produtor Topic - segunda execução
+![Produtor Topic 1](imagens/produtor-topic1.png)
+
+### Resultado da análise 1
+![Resultado da análise 1](imagens/resultado-analise-1.png)
+
+### Resultado da análise 2
+![Resultado da análise 2](imagens/resultado-analise-2.png)
+
+### Resultado da análise 3
+![Resultado da análise 3](imagens/resultado-analise-3.png)
+
+### Resultado da análise 4
+![Resultado da análise 4](imagens/resultado-analise-4.png)
